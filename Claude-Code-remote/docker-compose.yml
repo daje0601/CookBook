@@ -1,0 +1,12 @@
+services:
+  claude-telegram-bot:
+    build: .
+    restart: unless-stopped
+    env_file:
+      - .env
+    environment:
+      - ANTHROPIC_API_KEY=${ANTHROPIC_API_KEY}
+      - CLAUDE_WORKING_DIR=/workspace
+    volumes:
+      # Mount your project directory into the container
+      - ./workspace:/workspace
