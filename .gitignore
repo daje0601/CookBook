@@ -1,2 +1,8 @@
 .venv
-.DS_Store 
+.DS_Store
+
+# blog output (generated from .ipynb)
+python-tutorial/blog/
+
+# bkit PDCA status
+python-tutorial/docs/
