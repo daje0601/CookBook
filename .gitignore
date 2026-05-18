@@ -6,3 +6,12 @@ python-tutorial/blog/
 
 # bkit PDCA status
 python-tutorial/docs/
+
+# 로컬 전용 폴더 (git 추적 제외)
+.claude/
+.bkit/
+docs/
+
+# Python 캐시
+__pycache__/
+*.pyc

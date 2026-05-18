@@ -19,4 +19,5 @@ dependencies = [
 [dependency-groups]
 dev = [
     "ipykernel>=6.30.0",
+    "matplotlib>=3.10.9",
 ]
