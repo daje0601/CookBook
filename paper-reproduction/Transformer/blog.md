@@ -1,13 +1,5 @@
 오늘은 Transformer에 대해서 한번 공부를 해보려고 합니다. 
 
-  
-
-해당 포스팅은   
-Attention is all you need 논문, 딥러닝을 이용한 자연어처리 입문, 유튜버 나동빈, 유튜버 허민석, Tensorflow Transformer Tutorial, Andrew Ng Coursera강의를 믹스하여 제작하였음을 알려드립니다. 
-
-관련 링크들은 하단 reference를 참고하여 주시기 바랍니다. 또한, 개념과 코드를 동시에 설명하는 방식으로 포스팅을 진행하여 포스팅이 길어졌다는 점도 양해부탁드립니다. 
-
-  
 
 **1. 개요(등장배경)**
 
