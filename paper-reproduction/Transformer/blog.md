@@ -9,12 +9,6 @@ Attention is all you need 논문, 딥러닝을 이용한 자연어처리 �
 
   
 
-![](https://blog.kakaocdn.net/dna/cSfBcF/btrgB4HnNtn/AAAAAAAAAAAAAAAAAAAAAHhC9mM9iP_KqEigIbFAYJ_NkmHKD2mUghsi-kvfyyMP/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1764514799&allow_ip=&allow_referer=&signature=6%2BlKZJZ3YFQSCBfM3%2BkP%2B05OiCw%3D)
-
-출처 : 나동빈 유튜버 깃허브
-
-  
-
 **1. 개요(등장배경)**
 
  -. 기존의 seq2seq 모델은 encoder-decoder 구조로 구성되어 있었습니다. 여기서 encoder는 입력 시퀀스를 하나의 벡터 표현으로 압축하고, decoder는 이 벡터 표현을 통해서 출력 시퀀스를 만들어냈습니다.
